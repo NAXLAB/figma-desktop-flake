@@ -1,12 +1,24 @@
 {
   "nodes": {
+    "figma-appimage": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-42LdudLUkM1yJCaaEM1QGHOdJG62/zwul/mKjKRqSFo=",
+        "type": "file",
+        "url": "https://github.com/IliyaBrook/figma-linux/releases/download/126.10.10/figma-desktop-126.10.10-amd64.AppImage"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/IliyaBrook/figma-linux/releases/download/126.10.10/figma-desktop-126.10.10-amd64.AppImage"
+      }
+    },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1789149629,
-        "narHash": "sha256-H6GwaZzZf+4npqv0tph94w9tZddSjFjmQrVsW0z78uk=",
+        "lastModified": 1792094642,
+        "narHash": "sha256-zp8ToDMnqZcu4o4IH9pdwXFXGp7yLm/M0dEnNWnyd7I=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "eaad089433ca2bb662274377d33df3d0e51ef28b",
+        "rev": "fe13242281a67641c0102cdb1087f0ebe586c7df",
         "type": "github"
       },
       "original": {
@@ -18,6 +30,7 @@
     },
     "root": {
       "inputs": {
+        "figma-appimage": "figma-appimage",
         "nixpkgs": "nixpkgs"
       }
     }
